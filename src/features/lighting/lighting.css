@@ -1,0 +1,11 @@
+.lighting-swatch {
+  width: 24px;
+  height: 24px;
+  border: 1px solid var(--ant-color-border);
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.lighting-swatch:hover {
+  border-color: var(--ant-color-primary);
+}

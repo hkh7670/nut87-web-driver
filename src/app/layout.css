@@ -1,0 +1,57 @@
+.app-layout {
+  min-height: 100vh;
+}
+
+.app-sider {
+  border-inline-end: 1px solid var(--ant-color-border-secondary);
+}
+
+.app-brand {
+  padding: 20px 24px;
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--ant-color-primary);
+}
+
+.app-content {
+  padding: 24px;
+  overflow: auto;
+}
+
+.app-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+  padding: 12px 24px;
+  min-height: 64px;
+  background: var(--ant-color-bg-container);
+  border-bottom: 1px solid var(--ant-color-border-secondary);
+}
+
+/* 글자 단위로 쪼개져 세로로 늘어지지 않게 한다 */
+.app-header .ant-typography,
+.app-header .ant-tag,
+.app-header .ant-btn {
+  white-space: nowrap;
+}
+
+.app-brand-collapsed {
+  padding: 20px 0;
+  text-align: center;
+}
+
+@media (max-width: 767px) {
+  .app-header {
+    padding: 8px 12px;
+  }
+
+  .app-header-firmware {
+    display: none;
+  }
+
+  .app-content {
+    padding: 12px;
+  }
+}

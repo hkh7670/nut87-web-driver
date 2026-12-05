@@ -1,0 +1,67 @@
+.keyboard-view {
+  --unit: min(54px, calc((100vw - 300px) / var(--layout-w)));
+  --gap: 4px;
+  position: relative;
+  width: calc(var(--unit) * var(--layout-w));
+  height: calc(var(--unit) * var(--layout-h));
+  margin: 0 auto;
+  user-select: none;
+}
+
+.keyboard-key {
+  position: absolute;
+  left: calc(var(--unit) * var(--x));
+  top: calc(var(--unit) * var(--y));
+  width: calc(var(--unit) * var(--w) - var(--gap));
+  height: calc(var(--unit) - var(--gap));
+  padding: 2px;
+  border: 1px solid var(--ant-color-border);
+  border-radius: 6px;
+  background: var(--ant-color-bg-container);
+  color: var(--ant-color-text);
+  font-size: 11px;
+  line-height: 1.15;
+  cursor: pointer;
+  overflow: hidden;
+  transition:
+    border-color 0.15s,
+    background 0.15s;
+}
+
+.keyboard-key:hover:not(:disabled) {
+  border-color: var(--ant-color-primary);
+}
+
+.keyboard-key.is-marked {
+  color: var(--ant-color-primary);
+  font-weight: 600;
+}
+
+.keyboard-key.is-selected {
+  border-color: var(--ant-color-primary);
+  background: var(--ant-color-primary-bg);
+  box-shadow: 0 0 0 1px var(--ant-color-primary);
+}
+
+.keyboard-key:disabled {
+  cursor: not-allowed;
+  opacity: 0.4;
+}
+
+.keyboard-key-label {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  word-break: break-word;
+}
+
+.keyboard-key-color {
+  position: absolute;
+  left: 3px;
+  right: 3px;
+  bottom: 3px;
+  height: 5px;
+  border-radius: 3px;
+  background: var(--key-color, transparent);
+}

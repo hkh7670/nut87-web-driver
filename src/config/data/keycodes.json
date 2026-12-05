@@ -1,0 +1,4159 @@
+{
+ "basic": [
+  {
+   "value": 4,
+   "page": "KEYBOARD",
+   "label": {
+    "ko": "A",
+    "en": "A"
+   }
+  },
+  {
+   "value": 5,
+   "page": "KEYBOARD",
+   "label": {
+    "ko": "B",
+    "en": "B"
+   }
+  },
+  {
+   "value": 6,
+   "page": "KEYBOARD",
+   "label": {
+    "ko": "C",
+    "en": "C"
+   }
+  },
+  {
+   "value": 7,
+   "page": "KEYBOARD",
+   "label": {
+    "ko": "D",
+    "en": "D"
+   }
+  },
+  {
+   "value": 8,
+   "page": "KEYBOARD",
+   "label": {
+    "ko": "E",
+    "en": "E"
+   }
+  },
+  {
+   "value": 9,
+   "page": "KEYBOARD",
+   "label": {
+    "ko": "F",
+    "en": "F"
+   }
+  },
+  {
+   "value": 10,
+   "page": "KEYBOARD",
+   "label": {
+    "ko": "G",
+    "en": "G"
+   }
+  },
+  {
+   "value": 11,
+   "page": "KEYBOARD",
+   "label": {
+    "ko": "H",
+    "en": "H"
+   }
+  },
+  {
+   "value": 12,
+   "page": "KEYBOARD",
+   "label": {
+    "ko": "I",
+    "en": "I"
+   }
+  },
+  {
+   "value": 13,
+   "page": "KEYBOARD",
+   "label": {
+    "ko": "J",
+    "en": "J"
+   }
+  },
+  {
+   "value": 14,
+   "page": "KEYBOARD",
+   "label": {
+    "ko": "K",
+    "en": "K"
+   }
+  },
+  {
+   "value": 15,
+   "page": "KEYBOARD",
+   "label": {
+    "ko": "L",
+    "en": "L"
+   }
+  },
+  {
+   "value": 16,
+   "page": "KEYBOARD",
+   "label": {
+    "ko": "M",
+    "en": "M"
+   }
+  },
+  {
+   "value": 17,
+   "page": "KEYBOARD",
+   "label": {
+    "ko": "N",
+    "en": "N"
+   }
+  },
+  {
+   "value": 18,
+   "page": "KEYBOARD",
+   "label": {
+    "ko": "O",
+    "en": "O"
+   }
+  },
+  {
+   "value": 19,
+   "page": "KEYBOARD",
+   "label": {
+    "ko": "P",
+    "en": "P"
+   }
+  },
+  {
+   "value": 20,
+   "page": "KEYBOARD",
+   "label": {
+    "ko": "Q",
+    "en": "Q"
+   }
+  },
+  {
+   "value": 21,
+   "page": "KEYBOARD",
+   "label": {
+    "ko": "R",
+    "en": "R"
+   }
+  },
+  {
+   "value": 22,
+   "page": "KEYBOARD",
+   "label": {
+    "ko": "S",
+    "en": "S"
+   }
+  },
+  {
+   "value": 23,
+   "page": "KEYBOARD",
+   "label": {
+    "ko": "T",
+    "en": "T"
+   }
+  },
+  {
+   "value": 24,
+   "page": "KEYBOARD",
+   "label": {
+    "ko": "U",
+    "en": "U"
+   }
+  },
+  {
+   "value": 25,
+   "page": "KEYBOARD",
+   "label": {
+    "ko": "V",
+    "en": "V"
+   }
+  },
+  {
+   "value": 26,
+   "page": "KEYBOARD",
+   "label": {
+    "ko": "W",
+    "en": "W"
+   }
+  },
+  {
+   "value": 27,
+   "page": "KEYBOARD",
+   "label": {
+    "ko": "X",
+    "en": "X"
+   }
+  },
+  {
+   "value": 28,
+   "page": "KEYBOARD",
+   "label": {
+    "ko": "Y",
+    "en": "Y"
+   }
+  },
+  {
+   "value": 29,
+   "page": "KEYBOARD",
+   "label": {
+    "ko": "Z",
+    "en": "Z"
+   }
+  },
+  {
+   "value": 30,
+   "page": "KEYBOARD",
+   "label": {
+    "ko": "1 !",
+    "en": "1 !"
+   }
+  },
+  {
+   "value": 31,
+   "page": "KEYBOARD",
+   "label": {
+    "ko": "2 @",
+    "en": "2 @"
+   }
+  },
+  {
+   "value": 32,
+   "page": "KEYBOARD",
+   "label": {
+    "ko": "3 #",
+    "en": "3 #"
+   }
+  },
+  {
+   "value": 33,
+   "page": "KEYBOARD",
+   "label": {
+    "ko": "4 $",
+    "en": "4 $"
+   }
+  },
+  {
+   "value": 34,
+   "page": "KEYBOARD",
+   "label": {
+    "ko": "5 %",
+    "en": "5 %"
+   }
+  },
+  {
+   "value": 35,
+   "page": "KEYBOARD",
+   "label": {
+    "ko": "6 ^",
+    "en": "6 ^"
+   }
+  },
+  {
+   "value": 36,
+   "page": "KEYBOARD",
+   "label": {
+    "ko": "7 &",
+    "en": "7 &"
+   }
+  },
+  {
+   "value": 37,
+   "page": "KEYBOARD",
+   "label": {
+    "ko": "8 *",
+    "en": "8 *"
+   }
+  },
+  {
+   "value": 38,
+   "page": "KEYBOARD",
+   "label": {
+    "ko": "9 (",
+    "en": "9 ("
+   }
+  },
+  {
+   "value": 39,
+   "page": "KEYBOARD",
+   "label": {
+    "ko": "0 )",
+    "en": "0 )"
+   }
+  },
+  {
+   "value": 45,
+   "page": "KEYBOARD",
+   "label": {
+    "ko": "ˉ -",
+    "en": "ˉ -"
+   }
+  },
+  {
+   "value": 46,
+   "page": "KEYBOARD",
+   "label": {
+    "ko": "= +",
+    "en": "= +"
+   }
+  },
+  {
+   "value": 47,
+   "page": "KEYBOARD",
+   "label": {
+    "ko": "[ {",
+    "en": "[ {"
+   }
+  },
+  {
+   "value": 48,
+   "page": "KEYBOARD",
+   "label": {
+    "ko": "] }",
+    "en": "] }"
+   }
+  },
+  {
+   "value": 49,
+   "page": "KEYBOARD",
+   "label": {
+    "ko": "\\ |",
+    "en": "\\ |"
+   }
+  },
+  {
+   "value": 51,
+   "page": "KEYBOARD",
+   "label": {
+    "ko": "; :",
+    "en": "; :"
+   }
+  },
+  {
+   "value": 52,
+   "page": "KEYBOARD",
+   "label": {
+    "ko": "' \"",
+    "en": "' \""
+   }
+  },
+  {
+   "value": 53,
+   "page": "KEYBOARD",
+   "label": {
+    "ko": "` ~",
+    "en": "` ~"
+   }
+  },
+  {
+   "value": 54,
+   "page": "KEYBOARD",
+   "label": {
+    "ko": ",<",
+    "en": ",<"
+   }
+  },
+  {
+   "value": 55,
+   "page": "KEYBOARD",
+   "label": {
+    "ko": ".>",
+    "en": ".>"
+   }
+  },
+  {
+   "value": 56,
+   "page": "KEYBOARD",
+   "label": {
+    "ko": "/?",
+    "en": "/?"
+   }
+  },
+  {
+   "value": 100,
+   "page": "KEYBOARD",
+   "label": {
+    "ko": "\\",
+    "en": "\\"
+   }
+  },
+  {
+   "value": 50,
+   "page": "KEYBOARD",
+   "label": {
+    "ko": "\\",
+    "en": "\\"
+   }
+  },
+  {
+   "value": 175,
+   "page": "KEYBOARD",
+   "label": {
+    "ko": "Fn",
+    "en": "Fn"
+   }
+  }
+ ],
+ "extend": [
+  {
+   "value": 41,
+   "page": "KEYBOARD",
+   "label": {
+    "ko": "Esc",
+    "en": "Esc"
+   }
+  },
+  {
+   "value": 43,
+   "page": "KEYBOARD",
+   "label": {
+    "ko": "Tab",
+    "en": "Tab"
+   }
+  },
+  {
+   "value": 57,
+   "page": "KEYBOARD",
+   "label": {
+    "ko": "Caps",
+    "en": "Caps"
+   }
+  },
+  {
+   "value": 42,
+   "page": "KEYBOARD",
+   "label": {
+    "ko": "Backspace",
+    "en": "Backspace"
+   }
+  },
+  {
+   "value": 40,
+   "page": "KEYBOARD",
+   "label": {
+    "ko": "Enter",
+    "en": "Enter"
+   }
+  },
+  {
+   "value": 44,
+   "page": "KEYBOARD",
+   "label": {
+    "ko": "Space Bar",
+    "en": "Space Bar"
+   }
+  },
+  {
+   "value": 224,
+   "page": "KEYBOARD",
+   "label": {
+    "ko": "L-Ctrl",
+    "en": "L-Ctrl"
+   },
+   "param1": 1
+  },
+  {
+   "value": 228,
+   "page": "KEYBOARD",
+   "label": {
+    "ko": "R-Ctrl",
+    "en": "R-Ctrl"
+   },
+   "param1": 16
+  },
+  {
+   "value": 225,
+   "page": "KEYBOARD",
+   "label": {
+    "ko": "L-Shift",
+    "en": "L-Shift"
+   },
+   "param1": 2
+  },
+  {
+   "value": 229,
+   "page": "KEYBOARD",
+   "label": {
+    "ko": "R-Shift",
+    "en": "R-Shift"
+   },
+   "param1": 32
+  },
+  {
+   "value": 226,
+   "page": "KEYBOARD",
+   "label": {
+    "ko": "L-Alt",
+    "en": "L-Alt"
+   },
+   "param1": 4
+  },
+  {
+   "value": 230,
+   "page": "KEYBOARD",
+   "label": {
+    "ko": "R-Alt",
+    "en": "R-Alt"
+   },
+   "param1": 64
+  },
+  {
+   "value": 227,
+   "page": "KEYBOARD",
+   "label": {
+    "ko": "L-Win",
+    "en": "L-Win"
+   },
+   "param1": 8
+  },
+  {
+   "value": 101,
+   "page": "KEYBOARD",
+   "label": {
+    "ko": "Super",
+    "en": "Super"
+   }
+  },
+  {
+   "value": 82,
+   "page": "KEYBOARD",
+   "label": {
+    "ko": "↑",
+    "en": "↑"
+   }
+  },
+  {
+   "value": 81,
+   "page": "KEYBOARD",
+   "label": {
+    "ko": "↓",
+    "en": "↓"
+   }
+  },
+  {
+   "value": 79,
+   "page": "KEYBOARD",
+   "label": {
+    "ko": "→",
+    "en": "→"
+   }
+  },
+  {
+   "value": 80,
+   "page": "KEYBOARD",
+   "label": {
+    "ko": "←",
+    "en": "←"
+   }
+  },
+  {
+   "value": 74,
+   "page": "KEYBOARD",
+   "label": {
+    "ko": "Home",
+    "en": "Home"
+   }
+  },
+  {
+   "value": 77,
+   "page": "KEYBOARD",
+   "label": {
+    "ko": "End",
+    "en": "End"
+   }
+  },
+  {
+   "value": 73,
+   "page": "KEYBOARD",
+   "label": {
+    "ko": "Ins",
+    "en": "Ins"
+   }
+  },
+  {
+   "value": 76,
+   "page": "KEYBOARD",
+   "label": {
+    "ko": "Del",
+    "en": "Del"
+   }
+  },
+  {
+   "value": 75,
+   "page": "KEYBOARD",
+   "label": {
+    "ko": "PgUp",
+    "en": "PgUp"
+   }
+  },
+  {
+   "value": 78,
+   "page": "KEYBOARD",
+   "label": {
+    "ko": "PgDn",
+    "en": "PgDn"
+   }
+  },
+  {
+   "value": 70,
+   "page": "KEYBOARD",
+   "label": {
+    "ko": "Print",
+    "en": "Print"
+   }
+  },
+  {
+   "value": 71,
+   "page": "KEYBOARD",
+   "label": {
+    "ko": "Scroll",
+    "en": "Scroll"
+   }
+  },
+  {
+   "value": 72,
+   "page": "KEYBOARD",
+   "label": {
+    "ko": "Pause",
+    "en": "Pause"
+   }
+  },
+  {
+   "value": 58,
+   "page": "KEYBOARD",
+   "label": {
+    "ko": "F1",
+    "en": "F1"
+   }
+  },
+  {
+   "value": 59,
+   "page": "KEYBOARD",
+   "label": {
+    "ko": "F2",
+    "en": "F2"
+   }
+  },
+  {
+   "value": 60,
+   "page": "KEYBOARD",
+   "label": {
+    "ko": "F3",
+    "en": "F3"
+   }
+  },
+  {
+   "value": 61,
+   "page": "KEYBOARD",
+   "label": {
+    "ko": "F4",
+    "en": "F4"
+   }
+  },
+  {
+   "value": 62,
+   "page": "KEYBOARD",
+   "label": {
+    "ko": "F5",
+    "en": "F5"
+   }
+  },
+  {
+   "value": 63,
+   "page": "KEYBOARD",
+   "label": {
+    "ko": "F6",
+    "en": "F6"
+   }
+  },
+  {
+   "value": 64,
+   "page": "KEYBOARD",
+   "label": {
+    "ko": "F7",
+    "en": "F7"
+   }
+  },
+  {
+   "value": 65,
+   "page": "KEYBOARD",
+   "label": {
+    "ko": "F8",
+    "en": "F8"
+   }
+  },
+  {
+   "value": 66,
+   "page": "KEYBOARD",
+   "label": {
+    "ko": "F9",
+    "en": "F9"
+   }
+  },
+  {
+   "value": 67,
+   "page": "KEYBOARD",
+   "label": {
+    "ko": "F10",
+    "en": "F10"
+   }
+  },
+  {
+   "value": 68,
+   "page": "KEYBOARD",
+   "label": {
+    "ko": "F11",
+    "en": "F11"
+   }
+  },
+  {
+   "value": 69,
+   "page": "KEYBOARD",
+   "label": {
+    "ko": "F12",
+    "en": "F12"
+   }
+  },
+  {
+   "value": 83,
+   "page": "KEYBOARD",
+   "label": {
+    "ko": "Num Lock",
+    "en": "Num Lock"
+   }
+  },
+  {
+   "value": 89,
+   "page": "KEYBOARD",
+   "label": {
+    "ko": "Num 1",
+    "en": "Num 1"
+   }
+  },
+  {
+   "value": 90,
+   "page": "KEYBOARD",
+   "label": {
+    "ko": "Num 2",
+    "en": "Num 2"
+   }
+  },
+  {
+   "value": 91,
+   "page": "KEYBOARD",
+   "label": {
+    "ko": "Num 3",
+    "en": "Num 3"
+   }
+  },
+  {
+   "value": 92,
+   "page": "KEYBOARD",
+   "label": {
+    "ko": "Num 4",
+    "en": "Num 4"
+   }
+  },
+  {
+   "value": 93,
+   "page": "KEYBOARD",
+   "label": {
+    "ko": "Num 5",
+    "en": "Num 5"
+   }
+  },
+  {
+   "value": 94,
+   "page": "KEYBOARD",
+   "label": {
+    "ko": "Num 6",
+    "en": "Num 6"
+   }
+  },
+  {
+   "value": 95,
+   "page": "KEYBOARD",
+   "label": {
+    "ko": "Num 7",
+    "en": "Num 7"
+   }
+  },
+  {
+   "value": 96,
+   "page": "KEYBOARD",
+   "label": {
+    "ko": "Num 8",
+    "en": "Num 8"
+   }
+  },
+  {
+   "value": 97,
+   "page": "KEYBOARD",
+   "label": {
+    "ko": "Num 9",
+    "en": "Num 9"
+   }
+  },
+  {
+   "value": 98,
+   "page": "KEYBOARD",
+   "label": {
+    "ko": "Num 0",
+    "en": "Num 0"
+   }
+  },
+  {
+   "value": 84,
+   "page": "KEYBOARD",
+   "label": {
+    "ko": "Num /",
+    "en": "Num /"
+   }
+  },
+  {
+   "value": 99,
+   "page": "KEYBOARD",
+   "label": {
+    "ko": "Num .",
+    "en": "Num ."
+   }
+  },
+  {
+   "value": 85,
+   "page": "KEYBOARD",
+   "label": {
+    "ko": "Num *",
+    "en": "Num *"
+   }
+  },
+  {
+   "value": 86,
+   "page": "KEYBOARD",
+   "label": {
+    "ko": "Num -",
+    "en": "Num -"
+   }
+  },
+  {
+   "value": 87,
+   "page": "KEYBOARD",
+   "label": {
+    "ko": "Num +",
+    "en": "Num +"
+   }
+  },
+  {
+   "value": 88,
+   "page": "KEYBOARD",
+   "label": {
+    "ko": "Num Enter",
+    "en": "Num Enter"
+   }
+  },
+  {
+   "value": 111,
+   "page": "KEYBOARD",
+   "label": {
+    "ko": "⊠",
+    "en": "⊠"
+   }
+  }
+ ],
+ "special": [
+  {
+   "value": 1,
+   "page": "MOUSE",
+   "label": {
+    "ko": "마우스 왼쪽 버튼",
+    "en": "Left mouse button"
+   },
+   "param1": 1
+  },
+  {
+   "value": 4,
+   "page": "MOUSE",
+   "label": {
+    "ko": "마우스 가운데 버튼",
+    "en": "Middle mouse button"
+   },
+   "param1": 1
+  },
+  {
+   "value": 2,
+   "page": "MOUSE",
+   "label": {
+    "ko": "마우스 오른쪽 버튼",
+    "en": "Right mouse button"
+   },
+   "param1": 1
+  },
+  {
+   "value": 1,
+   "page": "MOUSE",
+   "label": {
+    "ko": "마우스 휠 위로 스크롤",
+    "en": "Mouse scroll up"
+   },
+   "param1": 3
+  },
+  {
+   "value": 255,
+   "page": "MOUSE",
+   "label": {
+    "ko": "마우스 휠 아래로 스크롤",
+    "en": "Mouse scroll down"
+   },
+   "param1": 3
+  },
+  {
+   "value": 16,
+   "page": "MOUSE",
+   "label": {
+    "ko": "마우스 앞으로 가기 버튼",
+    "en": "Mouse forward button"
+   },
+   "param1": 1
+  },
+  {
+   "value": 8,
+   "page": "MOUSE",
+   "label": {
+    "ko": "마우스 뒤로 가기 버튼",
+    "en": "Mouse backward button"
+   },
+   "param1": 1
+  },
+  {
+   "value": 404,
+   "page": "CONSUMER_KEY",
+   "label": {
+    "ko": "내 컴퓨터",
+    "en": "My Computer"
+   }
+  },
+  {
+   "value": 402,
+   "page": "CONSUMER_KEY",
+   "label": {
+    "ko": "계산기",
+    "en": "Calculator"
+   }
+  },
+  {
+   "value": 394,
+   "page": "CONSUMER_KEY",
+   "label": {
+    "ko": "이메일",
+    "en": "Email"
+   }
+  },
+  {
+   "value": 387,
+   "page": "CONSUMER_KEY",
+   "label": {
+    "ko": "멀티미디어",
+    "en": "Multi media"
+   }
+  },
+  {
+   "value": 205,
+   "page": "CONSUMER_KEY",
+   "label": {
+    "ko": "재생 / 일시 정지",
+    "en": "Play /Pause"
+   }
+  },
+  {
+   "value": 183,
+   "page": "CONSUMER_KEY",
+   "label": {
+    "ko": "재생 중지",
+    "en": "Stop Playback"
+   }
+  },
+  {
+   "value": 182,
+   "page": "CONSUMER_KEY",
+   "label": {
+    "ko": "이전 트랙",
+    "en": "Previous Track"
+   }
+  },
+  {
+   "value": 181,
+   "page": "CONSUMER_KEY",
+   "label": {
+    "ko": "다음 트랙",
+    "en": "Next Track"
+   }
+  },
+  {
+   "value": 233,
+   "page": "CONSUMER_KEY",
+   "label": {
+    "ko": "볼륨 높이기",
+    "en": "Volume +"
+   }
+  },
+  {
+   "value": 234,
+   "page": "CONSUMER_KEY",
+   "label": {
+    "ko": "볼륨 낮추기",
+    "en": "Volume -"
+   }
+  },
+  {
+   "value": 226,
+   "page": "CONSUMER_KEY",
+   "label": {
+    "ko": "음소거",
+    "en": "Mute"
+   }
+  },
+  {
+   "value": 547,
+   "page": "CONSUMER_KEY",
+   "label": {
+    "ko": "홈",
+    "en": "Home"
+   }
+  },
+  {
+   "value": 551,
+   "page": "CONSUMER_KEY",
+   "label": {
+    "ko": "새로 고침",
+    "en": "Refresh"
+   }
+  },
+  {
+   "value": 549,
+   "page": "CONSUMER_KEY",
+   "label": {
+    "ko": "앞으로",
+    "en": "Forward"
+   }
+  },
+  {
+   "value": 548,
+   "page": "CONSUMER_KEY",
+   "label": {
+    "ko": "뒤로",
+    "en": "Backward"
+   }
+  },
+  {
+   "value": 554,
+   "page": "CONSUMER_KEY",
+   "label": {
+    "ko": "즐겨찾기",
+    "en": "Favorites"
+   }
+  },
+  {
+   "value": 545,
+   "page": "CONSUMER_KEY",
+   "label": {
+    "ko": "검색",
+    "en": "Search"
+   }
+  }
+ ],
+ "func": [
+  {
+   "value": 1,
+   "page": "FUNC",
+   "label": {
+    "ko": "공장 설정 복원",
+    "en": "Restore Factory Settings"
+   }
+  },
+  {
+   "value": 2,
+   "page": "FUNC",
+   "label": {
+    "ko": "블루투스 채널 1",
+    "en": "Bluetooth Channel 1"
+   }
+  },
+  {
+   "value": 3,
+   "page": "FUNC",
+   "label": {
+    "ko": "블루투스 채널 2",
+    "en": "Bluetooth Channel 2"
+   }
+  },
+  {
+   "value": 4,
+   "page": "FUNC",
+   "label": {
+    "ko": "블루투스 채널 3",
+    "en": "Bluetooth Channel 3"
+   }
+  },
+  {
+   "value": 5,
+   "page": "FUNC",
+   "label": {
+    "ko": "무선 재연결",
+    "en": "Wireless Reconnect"
+   }
+  },
+  {
+   "value": 6,
+   "page": "FUNC",
+   "label": {
+    "ko": "F 키 전환",
+    "en": "F-Key Switch"
+   }
+  },
+  {
+   "value": 7,
+   "page": "FUNC",
+   "label": {
+    "ko": "배터리 확인",
+    "en": "Check Battery"
+   }
+  },
+  {
+   "value": 8,
+   "page": "FUNC",
+   "label": {
+    "ko": "WIN",
+    "en": "WIN"
+   }
+  },
+  {
+   "value": 9,
+   "page": "FUNC",
+   "label": {
+    "ko": "MAC",
+    "en": "MAC"
+   }
+  },
+  {
+   "value": 10,
+   "page": "FUNC",
+   "label": {
+    "ko": "ANDROID",
+    "en": "ANDROID"
+   }
+  },
+  {
+   "value": 11,
+   "page": "FUNC",
+   "label": {
+    "ko": "조명 효과 전환",
+    "en": "Light Effect Switch"
+   }
+  },
+  {
+   "value": 12,
+   "page": "FUNC",
+   "label": {
+    "ko": "조명 색상 전환",
+    "en": "Light Color Switch"
+   }
+  },
+  {
+   "value": 13,
+   "page": "FUNC",
+   "label": {
+    "ko": "조명 밝기 증가",
+    "en": "Increase Light Brightness"
+   }
+  },
+  {
+   "value": 14,
+   "page": "FUNC",
+   "label": {
+    "ko": "조명 밝기 감소",
+    "en": "Decrease Light Brightness"
+   }
+  },
+  {
+   "value": 15,
+   "page": "FUNC",
+   "label": {
+    "ko": "조명 속도 증가",
+    "en": "Increase Light Speed"
+   }
+  },
+  {
+   "value": 16,
+   "page": "FUNC",
+   "label": {
+    "ko": "조명 속도 감소",
+    "en": "Decrease Light Speed"
+   }
+  },
+  {
+   "value": 17,
+   "page": "FUNC",
+   "label": {
+    "ko": "조명 끄기",
+    "en": "Turn Off Lights"
+   }
+  },
+  {
+   "value": 18,
+   "page": "FUNC",
+   "label": {
+    "ko": "ALT + TAB",
+    "en": "ALT + TAB"
+   }
+  },
+  {
+   "value": 19,
+   "page": "FUNC",
+   "label": {
+    "ko": "WIN + E",
+    "en": "WIN + E"
+   }
+  },
+  {
+   "value": 20,
+   "page": "FUNC",
+   "label": {
+    "ko": "WIN + TAB",
+    "en": "WIN + TAB"
+   }
+  },
+  {
+   "value": 21,
+   "page": "FUNC",
+   "label": {
+    "ko": "WIN + H",
+    "en": "WIN + H"
+   }
+  },
+  {
+   "value": 22,
+   "page": "FUNC",
+   "label": {
+    "ko": "윈도우 잠금",
+    "en": "Lock Win"
+   }
+  },
+  {
+   "value": 23,
+   "page": "FUNC",
+   "label": {
+    "ko": "측면 조명 효과 전환",
+    "en": "Side Light Effect Switch"
+   }
+  },
+  {
+   "value": 24,
+   "page": "FUNC",
+   "label": {
+    "ko": "측면 조명 색상 전환",
+    "en": "Side Light Color Switch"
+   }
+  },
+  {
+   "value": 25,
+   "page": "FUNC",
+   "label": {
+    "ko": "측면 조명 밝기 조절",
+    "en": "Side Light Brightness Adjustment"
+   }
+  },
+  {
+   "value": 26,
+   "page": "FUNC",
+   "label": {
+    "ko": "측면 조명 속도 조절",
+    "en": "Side Light Speed Adjustment"
+   }
+  },
+  {
+   "value": 27,
+   "page": "FUNC",
+   "label": {
+    "ko": "전면 라이트 스트립 효과 전환",
+    "en": "Front Light Strip Effect Switch"
+   }
+  },
+  {
+   "value": 28,
+   "page": "FUNC",
+   "label": {
+    "ko": "전면 라이트 스트립 속도 조절",
+    "en": "Front Light Strip Speed Adjustment"
+   }
+  },
+  {
+   "value": 29,
+   "page": "FUNC",
+   "label": {
+    "ko": "전면 라이트 스트립 색상 전환",
+    "en": "Front Light Strip Color Switch"
+   }
+  },
+  {
+   "value": 30,
+   "page": "FUNC",
+   "label": {
+    "ko": "Ctrl + UP",
+    "en": "Ctrl + UP"
+   }
+  },
+  {
+   "value": 31,
+   "page": "FUNC",
+   "label": {
+    "ko": "USB 모드",
+    "en": "USB Mode"
+   }
+  },
+  {
+   "value": 32,
+   "page": "FUNC",
+   "label": {
+    "ko": "조명 방향",
+    "en": "Lighting Direction"
+   }
+  },
+  {
+   "value": 33,
+   "page": "FUNC",
+   "label": {
+    "ko": "ALT + ESC",
+    "en": "ALT + ESC"
+   }
+  },
+  {
+   "value": 34,
+   "page": "FUNC",
+   "label": {
+    "ko": "SHIFT + GAT",
+    "en": "SHIFT + GAT"
+   }
+  },
+  {
+   "value": 35,
+   "page": "FUNC",
+   "label": {
+    "ko": "화면 왼쪽 스와이프",
+    "en": "Screen Left Swipe"
+   }
+  },
+  {
+   "value": 36,
+   "page": "FUNC",
+   "label": {
+    "ko": "화면 오른쪽 스와이프",
+    "en": "Screen Right Swipe"
+   }
+  },
+  {
+   "value": 37,
+   "page": "FUNC",
+   "label": {
+    "ko": "화면 확인",
+    "en": "Screen Confirm"
+   }
+  },
+  {
+   "value": 38,
+   "page": "FUNC",
+   "label": {
+    "ko": "조명 테스트",
+    "en": "Test Lighting"
+   }
+  },
+  {
+   "value": 39,
+   "page": "FUNC",
+   "label": {
+    "ko": "화면 끄기",
+    "en": "Turn Off Screen"
+   }
+  },
+  {
+   "value": 40,
+   "page": "FUNC",
+   "label": {
+    "ko": "매트릭스 조명 효과 전환",
+    "en": "Matrix Light Effect Switch"
+   }
+  },
+  {
+   "value": 41,
+   "page": "FUNC",
+   "label": {
+    "ko": "매트릭스 밝기 +",
+    "en": "Matrix Brightness +"
+   }
+  },
+  {
+   "value": 42,
+   "page": "FUNC",
+   "label": {
+    "ko": "매트릭스 밝기 -",
+    "en": "Matrix Brightness -"
+   }
+  },
+  {
+   "value": 43,
+   "page": "FUNC",
+   "label": {
+    "ko": "매트릭스 속도 -",
+    "en": "Matrix Speed -"
+   }
+  },
+  {
+   "value": 44,
+   "page": "FUNC",
+   "label": {
+    "ko": "매트릭스 속도 +",
+    "en": "Matrix Speed +"
+   }
+  },
+  {
+   "value": 45,
+   "page": "FUNC",
+   "label": {
+    "ko": "단일 키 / 전체 키 무선 웨이크업 스위치",
+    "en": "Single Key / Full Key Wireless Wake-up Switch"
+   }
+  },
+  {
+   "value": 46,
+   "page": "FUNC",
+   "label": {
+    "ko": "노브 모드 전환",
+    "en": "Knob Mode Switch"
+   }
+  },
+  {
+   "value": 47,
+   "page": "FUNC",
+   "label": {
+    "ko": "WIN + X",
+    "en": "WIN + X"
+   }
+  },
+  {
+   "value": 48,
+   "page": "FUNC",
+   "label": {
+    "ko": "Ctrl/Caps 키 교환",
+    "en": "Swap CTL/CAP"
+   }
+  },
+  {
+   "value": 49,
+   "page": "FUNC",
+   "label": {
+    "ko": "드라이버 설정 차단/활성화",
+    "en": "Disable/Enable Driver Settings"
+   }
+  },
+  {
+   "value": 50,
+   "page": "FUNC",
+   "label": {
+    "ko": "Ctrl+↓",
+    "en": "CTRL+Down"
+   }
+  },
+  {
+   "value": 51,
+   "page": "FUNC",
+   "label": {
+    "ko": "라이트 효과 전진 방향 전환",
+    "en": "Lighting Effect Forward Switch"
+   }
+  },
+  {
+   "value": 52,
+   "page": "FUNC",
+   "label": {
+    "ko": "라이트 효과 역방향 전환",
+    "en": "Lighting Effect Reverse Switch"
+   }
+  },
+  {
+   "value": 53,
+   "page": "FUNC",
+   "label": {
+    "ko": "WIN + D",
+    "en": "WIN + D"
+   }
+  },
+  {
+   "value": 54,
+   "page": "FUNC",
+   "label": {
+    "ko": "사운드 리액티브 조명 색상 전환",
+    "en": "Audio Reactive Light Color Switch"
+   }
+  },
+  {
+   "value": 55,
+   "page": "FUNC",
+   "label": {
+    "ko": "사운드 리액티브 조명 모드 전환",
+    "en": "Audio Reactive Light Mode Switch"
+   }
+  },
+  {
+   "value": 56,
+   "page": "FUNC",
+   "label": {
+    "ko": "사운드 리액티브 조명 켜기/끄기",
+    "en": "Audio Reactive Light Toggle"
+   }
+  },
+  {
+   "value": 57,
+   "page": "FUNC",
+   "label": {
+    "ko": "Home",
+    "en": "Home"
+   }
+  },
+  {
+   "value": 58,
+   "page": "FUNC",
+   "label": {
+    "ko": "IOS",
+    "en": "IOS"
+   }
+  },
+  {
+   "value": 59,
+   "page": "FUNC",
+   "label": {
+    "ko": "매트릭스 디스플레이 테스트 모드",
+    "en": "Matrix Screen Test Mode"
+   }
+  },
+  {
+   "value": 60,
+   "page": "FUNC",
+   "label": {
+    "ko": "매트릭스 디스플레이 테스트 색상",
+    "en": "Matrix Screen Test Color"
+   }
+  },
+  {
+   "value": 61,
+   "page": "FUNC",
+   "label": {
+    "ko": "앞면 LED 바 밝기 전환",
+    "en": "Front Light Strip Brightness Switch"
+   }
+  },
+  {
+   "value": 62,
+   "page": "FUNC",
+   "label": {
+    "ko": "매트릭스 디스플레이 켜기/끄기",
+    "en": "Matrix Screen Toggle"
+   }
+  },
+  {
+   "value": 63,
+   "page": "FUNC",
+   "label": {
+    "ko": "GIF 모드",
+    "en": "GIF Mode"
+   }
+  },
+  {
+   "value": 64,
+   "page": "FUNC",
+   "label": {
+    "ko": "정면 LED 스트립 속도 +",
+    "en": "Front LED Strip Speed +"
+   }
+  },
+  {
+   "value": 65,
+   "page": "FUNC",
+   "label": {
+    "ko": "정면 LED 스트립 속도 -",
+    "en": "Front LED Strip Speed -"
+   }
+  },
+  {
+   "value": 66,
+   "page": "FUNC",
+   "label": {
+    "ko": "정면 LED 스트립 밝기 +",
+    "en": "Front LED Strip Brightness +"
+   }
+  },
+  {
+   "value": 67,
+   "page": "FUNC",
+   "label": {
+    "ko": "정면 LED 스트립 밝기 -",
+    "en": "Front LED Strip Brightness -"
+   }
+  },
+  {
+   "value": 68,
+   "page": "FUNC",
+   "label": {
+    "ko": "단축키 차단/활성화",
+    "en": "Block/enable key shortcuts"
+   }
+  },
+  {
+   "value": 69,
+   "page": "FUNC",
+   "label": {
+    "ko": "블루투스 채널 4",
+    "en": "Bluetooth Channel 4"
+   }
+  },
+  {
+   "value": 70,
+   "page": "FUNC",
+   "label": {
+    "ko": "블루투스 채널 5",
+    "en": "Bluetooth Channel 5"
+   }
+  },
+  {
+   "value": 71,
+   "page": "FUNC",
+   "label": {
+    "ko": "사용자 정의 조명 1",
+    "en": "Custom Lights 1"
+   }
+  },
+  {
+   "value": 72,
+   "page": "FUNC",
+   "label": {
+    "ko": "사용자 정의 조명 2",
+    "en": "Custom Lights 2"
+   }
+  },
+  {
+   "value": 73,
+   "page": "FUNC",
+   "label": {
+    "ko": "궁극적 인 전력 절약을 켜거나 끄십시오",
+    "en": "Turn on/off ultimate power saving"
+   }
+  },
+  {
+   "value": 74,
+   "page": "FUNC",
+   "label": {
+    "ko": "측면 조명 색상 블록 색상",
+    "en": "Side light color block color"
+   }
+  },
+  {
+   "value": 75,
+   "page": "FUNC",
+   "label": {
+    "ko": "운전자를 켜십시오",
+    "en": "Turn on the driver"
+   }
+  },
+  {
+   "value": 76,
+   "page": "FUNC",
+   "label": {
+    "ko": "RT 정밀 스위치",
+    "en": "RT precision switch"
+   }
+  },
+  {
+   "value": 77,
+   "page": "FUNC",
+   "label": {
+    "ko": "램프 효과 상단 및 하단 전등 스위치",
+    "en": "Lamp effect upper and lower light switch"
+   }
+  },
+  {
+   "value": 78,
+   "page": "FUNC",
+   "label": {
+    "ko": "조명 효과 방향을 전환하십시오",
+    "en": "Switch the lighting effect direction"
+   }
+  },
+  {
+   "value": 79,
+   "page": "FUNC",
+   "label": {
+    "ko": "방향 키 변환",
+    "en": "Direction key conversion"
+   }
+  },
+  {
+   "value": 80,
+   "page": "FUNC",
+   "label": {
+    "ko": "백라이트 밝기 사이클 스위칭",
+    "en": "Backlight brightness cycle switching"
+   }
+  },
+  {
+   "value": 81,
+   "page": "FUNC",
+   "label": {
+    "ko": "백라이트 속도 사이클 스위칭",
+    "en": "Backlight speed cycle switching"
+   }
+  },
+  {
+   "value": 82,
+   "page": "FUNC",
+   "label": {
+    "ko": "USB 모드를 전환하십시오",
+    "en": "Switch USB mode"
+   }
+  },
+  {
+   "value": 83,
+   "page": "FUNC",
+   "label": {
+    "ko": "측면 조명을 끄십시오",
+    "en": "Turn off side lights"
+   }
+  },
+  {
+   "value": 84,
+   "page": "FUNC",
+   "label": {
+    "ko": "디스플레이 언어를 중국어로 전환하십시오",
+    "en": "Switch the display language to Chinese"
+   }
+  },
+  {
+   "value": 85,
+   "page": "FUNC",
+   "label": {
+    "ko": "디스플레이 언어를 영어로 전환하십시오",
+    "en": "Switch the display language to English"
+   }
+  },
+  {
+   "value": 86,
+   "page": "FUNC",
+   "label": {
+    "ko": "CTRL + SPACEBAR",
+    "en": "CTRL + SPACEBAR"
+   }
+  },
+  {
+   "value": 87,
+   "page": "FUNC",
+   "label": {
+    "ko": "측면 조명 RT 깊은 빛 효과",
+    "en": "Side light RT deep light effect"
+   }
+  },
+  {
+   "value": 88,
+   "page": "FUNC",
+   "label": {
+    "ko": "WIN + SPACEBAR",
+    "en": "WIN + SPACEBAR"
+   }
+  },
+  {
+   "value": 89,
+   "page": "FUNC",
+   "label": {
+    "ko": "LOGO LED ON/OFF",
+    "en": "LOGO LED ON/OFF"
+   }
+  },
+  {
+   "value": 90,
+   "page": "FUNC",
+   "label": {
+    "ko": "도트 매트릭스 화면 색상을 스위치하십시오",
+    "en": "Switch dot matrix screen color"
+   }
+  },
+  {
+   "value": 91,
+   "page": "FUNC",
+   "label": {
+    "ko": "라이트 바 오버레이 모드",
+    "en": "Light bar overlay mode"
+   }
+  },
+  {
+   "value": 92,
+   "page": "FUNC",
+   "label": {
+    "ko": "ALT + SPACEBAR",
+    "en": "ALT + SPACEBAR"
+   }
+  },
+  {
+   "value": 93,
+   "page": "FUNC",
+   "label": {
+    "ko": "원 클릭 하얀 빛",
+    "en": "One-click white light"
+   }
+  },
+  {
+   "value": 94,
+   "page": "FUNC",
+   "label": {
+    "ko": "WIN SHF의 스크린 샷",
+    "en": "Screenshot of WIN SHF S"
+   }
+  },
+  {
+   "value": 95,
+   "page": "FUNC",
+   "label": {
+    "ko": "APM 수를 켜거나 끄십시오",
+    "en": "Turn on/off APM count"
+   }
+  },
+  {
+   "value": 96,
+   "page": "FUNC",
+   "label": {
+    "ko": "궁극적 인 전력 절약을 켜거나 끄십시오",
+    "en": "Turn on/off ultimate power saving"
+   }
+  },
+  {
+   "value": 97,
+   "page": "FUNC",
+   "label": {
+    "ko": "한 번의 클릭으로 애니메이션을 입력하십시오",
+    "en": "Enter the animation with one click"
+   }
+  },
+  {
+   "value": 98,
+   "page": "FUNC",
+   "label": {
+    "ko": "사용자 정의 조명 3",
+    "en": "Custom Lights 3"
+   }
+  },
+  {
+   "value": 99,
+   "page": "FUNC",
+   "label": {
+    "ko": "맞춤형 라이트 녹음",
+    "en": "Custom light recording"
+   }
+  },
+  {
+   "value": 100,
+   "page": "FUNC",
+   "label": {
+    "ko": "로고 라이트 스위치",
+    "en": "LOGO light switch"
+   }
+  },
+  {
+   "value": 101,
+   "page": "FUNC",
+   "label": {
+    "ko": "8K 데이터 테스트",
+    "en": "8K data testing"
+   }
+  },
+  {
+   "value": 102,
+   "page": "FUNC",
+   "label": {
+    "ko": "SOCD 기능 스위치",
+    "en": "SOCD function switch"
+   }
+  },
+  {
+   "value": 103,
+   "page": "FUNC",
+   "label": {
+    "ko": "라이트 효과 재설정",
+    "en": "Light effect reset"
+   }
+  },
+  {
+   "value": 104,
+   "page": "FUNC",
+   "label": {
+    "ko": "주요 조명 효과/측면 조명 효과 밝기 플러스",
+    "en": "Main lighting effect/side lighting effect brightness plus"
+   }
+  },
+  {
+   "value": 105,
+   "page": "FUNC",
+   "label": {
+    "ko": "주요 조명 효과/측면 조명 효과 밝기 감소",
+    "en": "Main lighting effect/side lighting effect brightness reduction"
+   }
+  },
+  {
+   "value": 106,
+   "page": "FUNC",
+   "label": {
+    "ko": "주요 조명 효과/측면 조명 효과 속도 플러스",
+    "en": "Main lighting effect/side lighting effect speed plus"
+   }
+  },
+  {
+   "value": 107,
+   "page": "FUNC",
+   "label": {
+    "ko": "주요 조명 효과/측면 조명 효과 속도 감소",
+    "en": "Main lighting effect/side lighting effect speed reduction"
+   }
+  },
+  {
+   "value": 108,
+   "page": "FUNC",
+   "label": {
+    "ko": "주파수 테스트",
+    "en": "Frequency test"
+   }
+  },
+  {
+   "value": 109,
+   "page": "FUNC",
+   "label": {
+    "ko": "Win-> Mac 스위치를 앞뒤로 스위치합니다",
+    "en": "WIN->MAC switch back and forth"
+   }
+  },
+  {
+   "value": 110,
+   "page": "FUNC",
+   "label": {
+    "ko": "측면 빛의 밝기",
+    "en": "Side light brightness"
+   }
+  },
+  {
+   "value": 111,
+   "page": "FUNC",
+   "label": {
+    "ko": "측면광 밝기-",
+    "en": "Side light brightness-"
+   }
+  },
+  {
+   "value": 112,
+   "page": "FUNC",
+   "label": {
+    "ko": "HOME->END",
+    "en": "HOME->END"
+   }
+  },
+  {
+   "value": 113,
+   "page": "FUNC",
+   "label": {
+    "ko": "테스트 모드를 입력하십시오",
+    "en": "Enter test mode"
+   }
+  },
+  {
+   "value": 114,
+   "page": "FUNC",
+   "label": {
+    "ko": "alt_convert",
+    "en": "ALT_Convert"
+   }
+  },
+  {
+   "value": 115,
+   "page": "FUNC",
+   "label": {
+    "ko": "ENT_ 방향 변환",
+    "en": "ENT_Direction conversion"
+   }
+  },
+  {
+   "value": 116,
+   "page": "FUNC",
+   "label": {
+    "ko": "방향 키로 전환하십시오",
+    "en": "Switch to the direction keys"
+   }
+  },
+  {
+   "value": 117,
+   "page": "FUNC",
+   "label": {
+    "ko": "DELETE->HOME",
+    "en": "DELETE->HOME"
+   }
+  },
+  {
+   "value": 118,
+   "page": "FUNC",
+   "label": {
+    "ko": "END->INSERT",
+    "en": "END->INSERT"
+   }
+  },
+  {
+   "value": 119,
+   "page": "FUNC",
+   "label": {
+    "ko": "PAGEUP->PRINT",
+    "en": "PAGEUP->PRINT"
+   }
+  },
+  {
+   "value": 120,
+   "page": "FUNC",
+   "label": {
+    "ko": "PAGEDOWN->PAUSE",
+    "en": "PAGEDOWN->PAUSE"
+   }
+  },
+  {
+   "value": 121,
+   "page": "FUNC",
+   "label": {
+    "ko": "게임 모드 스위치",
+    "en": "Game mode switch"
+   }
+  },
+  {
+   "value": 122,
+   "page": "FUNC",
+   "label": {
+    "ko": "라이트박스 밝기",
+    "en": "Light box brightness"
+   }
+  },
+  {
+   "value": 123,
+   "page": "FUNC",
+   "label": {
+    "ko": "라이트 박스 밝기-",
+    "en": "Light box brightness-"
+   }
+  },
+  {
+   "value": 124,
+   "page": "FUNC",
+   "label": {
+    "ko": "라이트박스 속도",
+    "en": "Lightbox speed"
+   }
+  },
+  {
+   "value": 125,
+   "page": "FUNC",
+   "label": {
+    "ko": "라이트박스 속도-",
+    "en": "Lightbox speed-"
+   }
+  },
+  {
+   "value": 126,
+   "page": "FUNC",
+   "label": {
+    "ko": "로고 조명 효과 전환",
+    "en": "LOGO light effect switching"
+   }
+  },
+  {
+   "value": 127,
+   "page": "FUNC",
+   "label": {
+    "ko": "라이트박스 확산 모드 색상 전환",
+    "en": "Lightbox diffusion mode color switching"
+   }
+  },
+  {
+   "value": 128,
+   "page": "FUNC",
+   "label": {
+    "ko": "라이트박스 효과 전환",
+    "en": "Lightbox effect switching"
+   }
+  },
+  {
+   "value": 129,
+   "page": "FUNC",
+   "label": {
+    "ko": "라이트박스 색상 전환",
+    "en": "Lightbox color switching"
+   }
+  },
+  {
+   "value": 130,
+   "page": "FUNC",
+   "label": {
+    "ko": "픽업 라이트의 밝기 증가",
+    "en": "Increased brightness of pickup light"
+   }
+  },
+  {
+   "value": 131,
+   "page": "FUNC",
+   "label": {
+    "ko": "픽업 라이트의 밝기가 감소합니다.",
+    "en": "The brightness of the pickup light is reduced"
+   }
+  },
+  {
+   "value": 132,
+   "page": "FUNC",
+   "label": {
+    "ko": "픽업 라이트의 배경색 전환",
+    "en": "Switching the background color of the pickup light"
+   }
+  },
+  {
+   "value": 133,
+   "page": "FUNC",
+   "label": {
+    "ko": "픽업 라이트 방향 전환",
+    "en": "Pickup light direction switching"
+   }
+  },
+  {
+   "value": 134,
+   "page": "FUNC",
+   "label": {
+    "ko": "WIN+。",
+    "en": "WIN+。"
+   }
+  },
+  {
+   "value": 135,
+   "page": "FUNC",
+   "label": {
+    "ko": "CTRL+WIN+SPACEBAR",
+    "en": "CTRL+WIN+SPACEBAR"
+   }
+  },
+  {
+   "value": 136,
+   "page": "FUNC",
+   "label": {
+    "ko": "WIN+SHIFT+3",
+    "en": "WIN+SHIFT+3"
+   }
+  },
+  {
+   "value": 137,
+   "page": "FUNC",
+   "label": {
+    "ko": "WIN+SHIFT+4",
+    "en": "WIN+SHIFT+4"
+   }
+  },
+  {
+   "value": 138,
+   "page": "FUNC",
+   "label": {
+    "ko": "화면 아래의 버튼 표시등을 켜세요.",
+    "en": "Turn on the button light below the screen"
+   }
+  },
+  {
+   "value": 139,
+   "page": "FUNC",
+   "label": {
+    "ko": "항상 빨간불이 켜져 있어요",
+    "en": "Red light always on"
+   }
+  },
+  {
+   "value": 140,
+   "page": "FUNC",
+   "label": {
+    "ko": "초록불은 항상 켜져 있어요",
+    "en": "Green light is always on"
+   }
+  },
+  {
+   "value": 141,
+   "page": "FUNC",
+   "label": {
+    "ko": "블루라이트가 항상 켜져있어요",
+    "en": "Blue light always on"
+   }
+  },
+  {
+   "value": 142,
+   "page": "FUNC",
+   "label": {
+    "ko": "커스텀 조명 4",
+    "en": "Custom lighting 4"
+   }
+  },
+  {
+   "value": 143,
+   "page": "FUNC",
+   "label": {
+    "ko": "커스텀 조명 5",
+    "en": "Custom lighting 5"
+   }
+  },
+  {
+   "value": 144,
+   "page": "FUNC",
+   "label": {
+    "ko": "전체 키 잠금",
+    "en": "lock full key"
+   }
+  },
+  {
+   "value": 145,
+   "page": "FUNC",
+   "label": {
+    "ko": "WIN+I",
+    "en": "WIN+I"
+   }
+  },
+  {
+   "value": 146,
+   "page": "FUNC",
+   "label": {
+    "ko": "WIN+L",
+    "en": "WIN+L"
+   }
+  },
+  {
+   "value": 147,
+   "page": "FUNC",
+   "label": {
+    "ko": "측면 광속",
+    "en": "side light speed"
+   }
+  },
+  {
+   "value": 148,
+   "page": "FUNC",
+   "label": {
+    "ko": "측면광 속도-",
+    "en": "Side light speed-"
+   }
+  },
+  {
+   "value": 149,
+   "page": "FUNC",
+   "label": {
+    "ko": "측면 조명 방향 조정",
+    "en": "Side light direction adjustment"
+   }
+  },
+  {
+   "value": 150,
+   "page": "FUNC",
+   "label": {
+    "ko": "수익률 전환",
+    "en": "Switch rate of return"
+   }
+  },
+  {
+   "value": 151,
+   "page": "FUNC",
+   "label": {
+    "ko": "PAGEUP->INSERT",
+    "en": "PAGEUP->INSERT"
+   }
+  },
+  {
+   "value": 152,
+   "page": "FUNC",
+   "label": {
+    "ko": "PAGEDOWN->END",
+    "en": "PAGEDOWN->END"
+   }
+  },
+  {
+   "value": 153,
+   "page": "FUNC",
+   "label": {
+    "ko": "수동 교정",
+    "en": "Manual calibration"
+   }
+  },
+  {
+   "value": 154,
+   "page": "FUNC",
+   "label": {
+    "ko": "12/24 시간 전환",
+    "en": "12/24 time switch"
+   }
+  },
+  {
+   "value": 155,
+   "page": "FUNC",
+   "label": {
+    "ko": "맞춤형 조명 효과 전환",
+    "en": "Custom lighting effect switching"
+   }
+  },
+  {
+   "value": 156,
+   "page": "FUNC",
+   "label": {
+    "ko": "창문들",
+    "en": "windows"
+   }
+  },
+  {
+   "value": 157,
+   "page": "FUNC",
+   "label": {
+    "ko": "페이지업, 페이지다운 잠금",
+    "en": "pageup, pagedown lock"
+   }
+  },
+  {
+   "value": 158,
+   "page": "FUNC",
+   "label": {
+    "ko": "CMD 잠금",
+    "en": "CMD lock"
+   }
+  },
+  {
+   "value": 159,
+   "page": "FUNC",
+   "label": {
+    "ko": "부저 모드 전환",
+    "en": "Switch buzzer mode"
+   }
+  },
+  {
+   "value": 160,
+   "page": "FUNC",
+   "label": {
+    "ko": "픽업 라이트 켜기/끄기",
+    "en": "Turn on/off pickup light"
+   }
+  },
+  {
+   "value": 161,
+   "page": "FUNC",
+   "label": {
+    "ko": "디스플레이 스위치 홈페이지",
+    "en": "Display switch homepage"
+   }
+  },
+  {
+   "value": 162,
+   "page": "FUNC",
+   "label": {
+    "ko": "주변 조명 효과 밝기 조정",
+    "en": "Ambient lighting effect brightness adjustment"
+   }
+  },
+  {
+   "value": 163,
+   "page": "FUNC",
+   "label": {
+    "ko": "주변 조명 효과 속도 조정",
+    "en": "Ambient lighting effect speed adjustment"
+   }
+  },
+  {
+   "value": 164,
+   "page": "FUNC",
+   "label": {
+    "ko": "주변 조명 효과 색상 전환",
+    "en": "Ambient lighting effect color switching"
+   }
+  },
+  {
+   "value": 165,
+   "page": "FUNC",
+   "label": {
+    "ko": "주변 조명 효과 전환",
+    "en": "Ambient lighting effect switching"
+   }
+  },
+  {
+   "value": 166,
+   "page": "FUNC",
+   "label": {
+    "ko": "밝은 색상 앞으로 전환",
+    "en": "Light color forward switching"
+   }
+  },
+  {
+   "value": 167,
+   "page": "FUNC",
+   "label": {
+    "ko": "밝은 색상 역방향 전환",
+    "en": "Light color reverse switching"
+   }
+  },
+  {
+   "value": 168,
+   "page": "FUNC",
+   "label": {
+    "ko": "손잡이 아래 LED 스위치",
+    "en": "LED switch under the knob"
+   }
+  },
+  {
+   "value": 169,
+   "page": "FUNC",
+   "label": {
+    "ko": "유선 모드 전환",
+    "en": "Wired mode switching"
+   }
+  },
+  {
+   "value": 170,
+   "page": "FUNC",
+   "label": {
+    "ko": "표시등 모드 전환",
+    "en": "Switch indicator light mode"
+   }
+  },
+  {
+   "value": 171,
+   "page": "FUNC",
+   "label": {
+    "ko": "숫자 키패드와 Fn 키패드 간 전환",
+    "en": "Switch between numeric keypad and Fn keypad"
+   }
+  },
+  {
+   "value": 172,
+   "page": "FUNC",
+   "label": {
+    "ko": "GAT",
+    "en": "GAT"
+   }
+  },
+  {
+   "value": 173,
+   "page": "FUNC",
+   "label": {
+    "ko": "인코더 표시등",
+    "en": "Encoder light"
+   }
+  },
+  {
+   "value": 174,
+   "page": "FUNC",
+   "label": {
+    "ko": "8K 반환율 테스트",
+    "en": "8K return rate test"
+   }
+  },
+  {
+   "value": 175,
+   "page": "FUNC",
+   "label": {
+    "ko": "화면 밑의 빛",
+    "en": "light under screen"
+   }
+  },
+  {
+   "value": 176,
+   "page": "FUNC",
+   "label": {
+    "ko": "측면 전등 스위치",
+    "en": "side light switch"
+   }
+  },
+  {
+   "value": 177,
+   "page": "FUNC",
+   "label": {
+    "ko": "SHIFT_물음표",
+    "en": "SHIFT_Squestion mark"
+   }
+  },
+  {
+   "value": 178,
+   "page": "FUNC",
+   "label": {
+    "ko": "AI 볼륨 플러스",
+    "en": "AI volume plus"
+   }
+  },
+  {
+   "value": 179,
+   "page": "FUNC",
+   "label": {
+    "ko": "AI 볼륨 감소",
+    "en": "AI volume reduction"
+   }
+  },
+  {
+   "value": 180,
+   "page": "FUNC",
+   "label": {
+    "ko": "AI 화면 밝기 플러스",
+    "en": "AI screen brightness plus"
+   }
+  },
+  {
+   "value": 181,
+   "page": "FUNC",
+   "label": {
+    "ko": "AI 화면 밝기 감소",
+    "en": "AI screen brightness reduction"
+   }
+  },
+  {
+   "value": 182,
+   "page": "FUNC",
+   "label": {
+    "ko": "공장 설정 복원(FN R_ALT ESC)",
+    "en": "Restore factory settings (FN R_ALT ESC)"
+   }
+  },
+  {
+   "value": 183,
+   "page": "FUNC",
+   "label": {
+    "ko": "DKS 스위치",
+    "en": "DKS switch"
+   }
+  },
+  {
+   "value": 184,
+   "page": "FUNC",
+   "label": {
+    "ko": "아웃바운드 SIRI",
+    "en": "Outbound SIRI"
+   }
+  },
+  {
+   "value": 185,
+   "page": "FUNC",
+   "label": {
+    "ko": "로고 전등 스위치",
+    "en": "LOGO light switch"
+   }
+  },
+  {
+   "value": 186,
+   "page": "FUNC",
+   "label": {
+    "ko": "러브라이트 모드",
+    "en": "Love light mode"
+   }
+  },
+  {
+   "value": 187,
+   "page": "FUNC",
+   "label": {
+    "ko": "롤오버 없는 키 6개/모든 키",
+    "en": "6 keys/all keys without rollover"
+   }
+  },
+  {
+   "value": 188,
+   "page": "FUNC",
+   "label": {
+    "ko": "로고 조명 색상 전환",
+    "en": "LOGO light color switching"
+   }
+  },
+  {
+   "value": 189,
+   "page": "FUNC",
+   "label": {
+    "ko": "러브 모드에서 조명 효과 전환",
+    "en": "Switch the lighting effect in love mode"
+   }
+  },
+  {
+   "value": 190,
+   "page": "FUNC",
+   "label": {
+    "ko": "계산기 모드로 전환",
+    "en": "Switch to calculator mode"
+   }
+  },
+  {
+   "value": 191,
+   "page": "FUNC",
+   "label": {
+    "ko": "라이트박스 켜기/끄기",
+    "en": "Turn on/off lightbox"
+   }
+  },
+  {
+   "value": 192,
+   "page": "FUNC",
+   "label": {
+    "ko": "사용자 전환 애니메이션 표시",
+    "en": "Display switching user animation"
+   }
+  },
+  {
+   "value": 193,
+   "page": "FUNC",
+   "label": {
+    "ko": "조명 효과 방향 왼쪽",
+    "en": "Lighting effect direction left"
+   }
+  },
+  {
+   "value": 194,
+   "page": "FUNC",
+   "label": {
+    "ko": "조명 효과 방향 오른쪽",
+    "en": "Light effect direction right"
+   }
+  },
+  {
+   "value": 195,
+   "page": "FUNC",
+   "label": {
+    "ko": "앱 키로 전환",
+    "en": "Switch to APP key"
+   }
+  },
+  {
+   "value": 196,
+   "page": "FUNC",
+   "label": {
+    "ko": "조명 효과 스위치 1",
+    "en": "Lighting effect switch 1"
+   }
+  },
+  {
+   "value": 197,
+   "page": "FUNC",
+   "label": {
+    "ko": "조명 효과 스위치 2",
+    "en": "Lighting effect switch 2"
+   }
+  },
+  {
+   "value": 198,
+   "page": "FUNC",
+   "label": {
+    "ko": "조명 효과 전환 3",
+    "en": "Lighting effect switching 3"
+   }
+  },
+  {
+   "value": 199,
+   "page": "FUNC",
+   "label": {
+    "ko": "조명 효과 전환 4",
+    "en": "Lighting effect switching 4"
+   }
+  },
+  {
+   "value": 200,
+   "page": "FUNC",
+   "label": {
+    "ko": "프로필1 스위치",
+    "en": "profile1 switch"
+   }
+  },
+  {
+   "value": 201,
+   "page": "FUNC",
+   "label": {
+    "ko": "프로필2 스위치",
+    "en": "profile2 switch"
+   }
+  },
+  {
+   "value": 202,
+   "page": "FUNC",
+   "label": {
+    "ko": "프로파일3 스위치",
+    "en": "profile3 switch"
+   }
+  },
+  {
+   "value": 203,
+   "page": "FUNC",
+   "label": {
+    "ko": "프로필4 스위치",
+    "en": "profile4 switch"
+   }
+  },
+  {
+   "value": 204,
+   "page": "FUNC",
+   "label": {
+    "ko": "타이핑 디스플레이",
+    "en": "Typing display"
+   }
+  },
+  {
+   "value": 205,
+   "page": "FUNC",
+   "label": {
+    "ko": "테스트 모드 종료",
+    "en": "Exit test mode"
+   }
+  },
+  {
+   "value": 206,
+   "page": "FUNC",
+   "label": {
+    "ko": "LEFTALT+LEFTGUI+Q",
+    "en": "LEFTALT+LEFTGUI+Q"
+   }
+  },
+  {
+   "value": 207,
+   "page": "FUNC",
+   "label": {
+    "ko": "로고 조명 밝기 스위치",
+    "en": "LOGO light brightness switch"
+   }
+  },
+  {
+   "value": 208,
+   "page": "FUNC",
+   "label": {
+    "ko": "로고 광속 전환",
+    "en": "LOGO light speed switching"
+   }
+  },
+  {
+   "value": 209,
+   "page": "FUNC",
+   "label": {
+    "ko": "사용자 정의 바로가기 명령 1",
+    "en": "Custom shortcut command 1"
+   }
+  },
+  {
+   "value": 210,
+   "page": "FUNC",
+   "label": {
+    "ko": "CTRL+SHIFT+O",
+    "en": "CTRL+SHIFT+O"
+   }
+  },
+  {
+   "value": 211,
+   "page": "FUNC",
+   "label": {
+    "ko": "원클릭 드라이버 입력",
+    "en": "One-click driver entry"
+   }
+  },
+  {
+   "value": 212,
+   "page": "FUNC",
+   "label": {
+    "ko": "맞춤 바로가기 녹음 켜기",
+    "en": "Turn on custom shortcut recording"
+   }
+  },
+  {
+   "value": 213,
+   "page": "FUNC",
+   "label": {
+    "ko": "사용자 정의 바로가기 기록 끄기",
+    "en": "Turn off custom shortcut recording"
+   }
+  },
+  {
+   "value": 214,
+   "page": "FUNC",
+   "label": {
+    "ko": "공식 홈페이지를 열어보세요",
+    "en": "Open the official website"
+   }
+  },
+  {
+   "value": 215,
+   "page": "FUNC",
+   "label": {
+    "ko": "사랑의 조명 효과의 색상을 전환하세요",
+    "en": "Switch the color of the love light effect"
+   }
+  },
+  {
+   "value": 216,
+   "page": "FUNC",
+   "label": {
+    "ko": "CTRL+DOWN",
+    "en": "CTRL+DOWN"
+   }
+  },
+  {
+   "value": 217,
+   "page": "FUNC",
+   "label": {
+    "ko": "1~을 F1~F12로 변환",
+    "en": "1~ converted to F1~F12"
+   }
+  },
+  {
+   "value": 218,
+   "page": "FUNC",
+   "label": {
+    "ko": "Y~CMA를 PRINT~PAGEDOWN으로 변환",
+    "en": "Convert Y~CMA to PRINT~PAGEDOWN"
+   }
+  },
+  {
+   "value": 219,
+   "page": "FUNC",
+   "label": {
+    "ko": "?, R_ALT, APP, R_CTRL 방향 키로 전환",
+    "en": "?, R_ALT, APP, R_CTRL switch to direction keys"
+   }
+  },
+  {
+   "value": 220,
+   "page": "FUNC",
+   "label": {
+    "ko": "광속 조정",
+    "en": "Light speed adjustment"
+   }
+  },
+  {
+   "value": 221,
+   "page": "FUNC",
+   "label": {
+    "ko": "오프셋 주파수 테스트 모드",
+    "en": "Offset frequency test mode"
+   }
+  },
+  {
+   "value": 222,
+   "page": "FUNC",
+   "label": {
+    "ko": "FN+HOME",
+    "en": "FN+HOME"
+   }
+  },
+  {
+   "value": 223,
+   "page": "FUNC",
+   "label": {
+    "ko": "USB 조명 효과 전환",
+    "en": "USB light effect switching"
+   }
+  },
+  {
+   "value": 224,
+   "page": "FUNC",
+   "label": {
+    "ko": "USB 광속 전환",
+    "en": "USB light speed switching"
+   }
+  },
+  {
+   "value": 225,
+   "page": "FUNC",
+   "label": {
+    "ko": "USB 조명 밝기 전환",
+    "en": "USB light brightness switching"
+   }
+  },
+  {
+   "value": 226,
+   "page": "FUNC",
+   "label": {
+    "ko": "USB 조명 색상 전환",
+    "en": "USB light color switching"
+   }
+  },
+  {
+   "value": 227,
+   "page": "FUNC",
+   "label": {
+    "ko": "스위치 버튼 지연",
+    "en": "Switch button delay"
+   }
+  },
+  {
+   "value": 228,
+   "page": "FUNC",
+   "label": {
+    "ko": "도트 매트릭스 문자 모드",
+    "en": "Dot matrix character mode"
+   }
+  },
+  {
+   "value": 229,
+   "page": "FUNC",
+   "label": {
+    "ko": "터치 모드 켜기",
+    "en": "Turn on touch mode"
+   }
+  },
+  {
+   "value": 230,
+   "page": "FUNC",
+   "label": {
+    "ko": "전체 배터리 감지",
+    "en": "Full battery detection"
+   }
+  },
+  {
+   "value": 231,
+   "page": "FUNC",
+   "label": {
+    "ko": "충전 표시 스위치",
+    "en": "Charging indicator switch"
+   }
+  },
+  {
+   "value": 232,
+   "page": "FUNC",
+   "label": {
+    "ko": "최대 밝기 전환",
+    "en": "Toggle maximum brightness"
+   }
+  },
+  {
+   "value": 233,
+   "page": "FUNC",
+   "label": {
+    "ko": "CTRL+P",
+    "en": "CTRL+P"
+   }
+  },
+  {
+   "value": 234,
+   "page": "FUNC",
+   "label": {
+    "ko": "CTRL+C",
+    "en": "CTRL+C"
+   }
+  },
+  {
+   "value": 235,
+   "page": "FUNC",
+   "label": {
+    "ko": "CTRL+V",
+    "en": "CTRL+V"
+   }
+  },
+  {
+   "value": 236,
+   "page": "FUNC",
+   "label": {
+    "ko": "CTRL+S",
+    "en": "CTRL+S"
+   }
+  },
+  {
+   "value": 237,
+   "page": "FUNC",
+   "label": {
+    "ko": "스위치 RT 구성 1",
+    "en": "Switch RT configuration 1"
+   }
+  },
+  {
+   "value": 238,
+   "page": "FUNC",
+   "label": {
+    "ko": "스위치 RT 구성 2",
+    "en": "Switch RT configuration 2"
+   }
+  },
+  {
+   "value": 239,
+   "page": "FUNC",
+   "label": {
+    "ko": "스위치 RT 구성 3",
+    "en": "Switch RT configuration 3"
+   }
+  },
+  {
+   "value": 240,
+   "page": "FUNC",
+   "label": {
+    "ko": "스위치 RT 구성 4",
+    "en": "Switch RT configuration 4"
+   }
+  },
+  {
+   "value": 241,
+   "page": "FUNC",
+   "label": {
+    "ko": "조명 위치 위아래 전환",
+    "en": "Switching up and down light positions"
+   }
+  },
+  {
+   "value": 242,
+   "page": "FUNC",
+   "label": {
+    "ko": "win+M",
+    "en": "win+M"
+   }
+  },
+  {
+   "value": 243,
+   "page": "FUNC",
+   "label": {
+    "ko": "F1~F12 모드 전환",
+    "en": "F1~F12 mode switching"
+   }
+  },
+  {
+   "value": 244,
+   "page": "FUNC",
+   "label": {
+    "ko": "SHIFT+DOT",
+    "en": "SHIFT+DOT"
+   }
+  },
+  {
+   "value": 245,
+   "page": "FUNC",
+   "label": {
+    "ko": "SHIFT+CMA",
+    "en": "SHIFT+CMA"
+   }
+  },
+  {
+   "value": 246,
+   "page": "FUNC",
+   "label": {
+    "ko": "페이더_볼륨",
+    "en": "Fader_Volume"
+   }
+  },
+  {
+   "value": 247,
+   "page": "FUNC",
+   "label": {
+    "ko": "푸시로드_백라이트 밝기",
+    "en": "Push rod_backlight brightness"
+   }
+  },
+  {
+   "value": 248,
+   "page": "FUNC",
+   "label": {
+    "ko": "페이더_화면 밝기",
+    "en": "Fader_screen brightness"
+   }
+  },
+  {
+   "value": 249,
+   "page": "FUNC",
+   "label": {
+    "ko": "동적 조명 효과 스위치",
+    "en": "Dynamic light effect switch"
+   }
+  },
+  {
+   "value": 250,
+   "page": "FUNC",
+   "label": {
+    "ko": "상단 라이트 박스를 켜고 끕니다.",
+    "en": "Turn on and off the upper light box"
+   }
+  },
+  {
+   "value": 251,
+   "page": "FUNC",
+   "label": {
+    "ko": "왼쪽 및 오른쪽 조명 전환",
+    "en": "Left and right side light switching"
+   }
+  },
+  {
+   "value": 252,
+   "page": "FUNC",
+   "label": {
+    "ko": "왼쪽 및 오른쪽 측면 조명을 켜고 끕니다.",
+    "en": "Turn on and off the left and right side lights"
+   }
+  },
+  {
+   "value": 253,
+   "page": "FUNC",
+   "label": {
+    "ko": "모든 조명을 끄십시오",
+    "en": "Turn off all lights"
+   }
+  },
+  {
+   "value": 254,
+   "page": "FUNC",
+   "label": {
+    "ko": "맞춤 조명 전환",
+    "en": "Switch custom lights"
+   }
+  },
+  {
+   "value": 255,
+   "page": "FUNC",
+   "label": {
+    "ko": "롤오버 없는 키 6개",
+    "en": "6 keys without rollover"
+   }
+  },
+  {
+   "value": 256,
+   "page": "FUNC",
+   "label": {
+    "ko": "모든 키에 대한 롤오버 없음",
+    "en": "No rollover for all keys"
+   }
+  },
+  {
+   "value": 257,
+   "page": "FUNC",
+   "label": {
+    "ko": "전면 라이트 바의 조명 효과 전환",
+    "en": "Lighting effect switching on the front light bar"
+   }
+  },
+  {
+   "value": 258,
+   "page": "FUNC",
+   "label": {
+    "ko": "전면의 라이트 바 밝기 스위치",
+    "en": "Light bar brightness switch on the front"
+   }
+  },
+  {
+   "value": 259,
+   "page": "FUNC",
+   "label": {
+    "ko": "전면 하단 라이트 바 조명 효과 전환",
+    "en": "Front lower light bar light effect switching"
+   }
+  },
+  {
+   "value": 260,
+   "page": "FUNC",
+   "label": {
+    "ko": "전면 하단 라이트 바의 밝기 스위치",
+    "en": "Brightness switch of front lower light bar"
+   }
+  },
+  {
+   "value": 261,
+   "page": "FUNC",
+   "label": {
+    "ko": "터키어로 전환",
+    "en": "Switch to Turkish"
+   }
+  },
+  {
+   "value": 262,
+   "page": "FUNC",
+   "label": {
+    "ko": "일본어 전환",
+    "en": "Switch Japanese"
+   }
+  },
+  {
+   "value": 263,
+   "page": "FUNC",
+   "label": {
+    "ko": "측면 조명 밝기 플러스",
+    "en": "Side light brightness plus"
+   }
+  },
+  {
+   "value": 264,
+   "page": "FUNC",
+   "label": {
+    "ko": "측면 조명 밝기 감소",
+    "en": "Side light brightness decreases"
+   }
+  },
+  {
+   "value": 265,
+   "page": "FUNC",
+   "label": {
+    "ko": "CTRL+X",
+    "en": "CTRL+X"
+   }
+  },
+  {
+   "value": 266,
+   "page": "FUNC",
+   "label": {
+    "ko": "WIN+C",
+    "en": "WIN+C"
+   }
+  },
+  {
+   "value": 267,
+   "page": "FUNC",
+   "label": {
+    "ko": "WIN+V",
+    "en": "WIN+V"
+   }
+  },
+  {
+   "value": 268,
+   "page": "FUNC",
+   "label": {
+    "ko": "도트 매트릭스 화면 패턴 모드 전환",
+    "en": "Dot matrix screen pattern mode switching"
+   }
+  },
+  {
+   "value": 269,
+   "page": "FUNC",
+   "label": {
+    "ko": "작업 관리자",
+    "en": "task manager"
+   }
+  },
+  {
+   "value": 270,
+   "page": "FUNC",
+   "label": {
+    "ko": "스크롤락",
+    "en": "ScrollLock"
+   }
+  },
+  {
+   "value": 271,
+   "page": "FUNC",
+   "label": {
+    "ko": "화면 홈 모드",
+    "en": "Screen Home Mode"
+   }
+  },
+  {
+   "value": 272,
+   "page": "FUNC",
+   "label": {
+    "ko": "WIN+S",
+    "en": "WIN+S"
+   }
+  },
+  {
+   "value": 273,
+   "page": "FUNC",
+   "label": {
+    "ko": "F1-F12와 조합키 전환 잠금",
+    "en": "Lock F1-F12 and combo key switching"
+   }
+  },
+  {
+   "value": 274,
+   "page": "FUNC",
+   "label": {
+    "ko": "LOGO 조명 밝기 증가",
+    "en": "Increase LOGO light brightness"
+   }
+  },
+  {
+   "value": 275,
+   "page": "FUNC",
+   "label": {
+    "ko": "LOGO 조명 밝기 감소",
+    "en": "Decrease LOGO light brightness"
+   }
+  },
+  {
+   "value": 276,
+   "page": "FUNC",
+   "label": {
+    "ko": "유선/무선 모드 전환",
+    "en": "Wired/Wireless mode switch"
+   }
+  },
+  {
+   "value": 277,
+   "page": "FUNC",
+   "label": {
+    "ko": "NumLock 표시등 스위치",
+    "en": "NumLock indicator light switch"
+   }
+  },
+  {
+   "value": 278,
+   "page": "FUNC",
+   "label": {
+    "ko": "터치바 화면 밝기 조절 모드",
+    "en": "Touch bar screen brightness mode"
+   }
+  },
+  {
+   "value": 279,
+   "page": "FUNC",
+   "label": {
+    "ko": "터치바 음량 조절 모드",
+    "en": "Touch bar volume mode"
+   }
+  },
+  {
+   "value": 280,
+   "page": "FUNC",
+   "label": {
+    "ko": "터치바 백라이트 밝기 조절 모드",
+    "en": "Touch bar backlight brightness mode"
+   }
+  },
+  {
+   "value": 281,
+   "page": "FUNC",
+   "label": {
+    "ko": "터치바 백라이트 속도 조절 모드",
+    "en": "Touch bar backlight speed mode"
+   }
+  },
+  {
+   "value": 282,
+   "page": "FUNC",
+   "label": {
+    "ko": "키 저지연 모드 진입/종료",
+    "en": "Enter/exit key low latency mode"
+   }
+  },
+  {
+   "value": 283,
+   "page": "FUNC",
+   "label": {
+    "ko": "저전력 모드 진입",
+    "en": "Enter low power mode"
+   }
+  },
+  {
+   "value": 284,
+   "page": "FUNC",
+   "label": {
+    "ko": "화면 GIF 순환 전환",
+    "en": "Cycle screen GIF"
+   }
+  },
+  {
+   "value": 285,
+   "page": "FUNC",
+   "label": {
+    "ko": "절전 시간 전환",
+    "en": "Switch sleep time"
+   }
+  },
+  {
+   "value": 286,
+   "page": "FUNC",
+   "label": {
+    "ko": "다중 창 전환",
+    "en": "Multi-window Switch"
+   }
+  },
+  {
+   "value": 287,
+   "page": "FUNC",
+   "label": {
+    "ko": "원클릭 페어링",
+    "en": "One-click pairing"
+   }
+  },
+  {
+   "value": 288,
+   "page": "FUNC",
+   "label": {
+    "ko": "매트릭스 조명 효과 역방향 전환",
+    "en": "Reverse matrix light effect switch"
+   }
+  },
+  {
+   "value": 289,
+   "page": "FUNC",
+   "label": {
+    "ko": "언어 모드 전환",
+    "en": "Language mode switch"
+   }
+  },
+  {
+   "value": 290,
+   "page": "FUNC",
+   "label": {
+    "ko": "이전 조명 효과로 전환",
+    "en": "Switch to previous light effect"
+   }
+  },
+  {
+   "value": 291,
+   "page": "FUNC",
+   "label": {
+    "ko": "현재 채널 표시",
+    "en": "Show current channel"
+   }
+  },
+  {
+   "value": 292,
+   "page": "FUNC",
+   "label": {
+    "ko": "조명 효과 재설정",
+    "en": "Reset light effect"
+   }
+  },
+  {
+   "value": 293,
+   "page": "FUNC",
+   "label": {
+    "ko": "터치바 조절 모드 전환",
+    "en": "Touch bar adjustment mode switch"
+   }
+  },
+  {
+   "value": 294,
+   "page": "FUNC",
+   "label": {
+    "ko": "화면 12/24시간제 전환",
+    "en": "Screen 12/24-hour format switch"
+   }
+  },
+  {
+   "value": 295,
+   "page": "FUNC",
+   "label": {
+    "ko": "노브 조명 효과 전환",
+    "en": "Knob light effect switch"
+   }
+  },
+  {
+   "value": 296,
+   "page": "FUNC",
+   "label": {
+    "ko": "노브 조명 색상 전환",
+    "en": "Knob light color switch"
+   }
+  },
+  {
+   "value": 297,
+   "page": "FUNC",
+   "label": {
+    "ko": "노브 조명 밝기 전환",
+    "en": "Knob light brightness switch"
+   }
+  },
+  {
+   "value": 298,
+   "page": "FUNC",
+   "label": {
+    "ko": "노브 조명 속도 전환",
+    "en": "Knob light speed switch"
+   }
+  },
+  {
+   "value": 299,
+   "page": "FUNC",
+   "label": {
+    "ko": "이전 곡으로 전환",
+    "en": "Switch to previous track"
+   }
+  },
+  {
+   "value": 300,
+   "page": "FUNC",
+   "label": {
+    "ko": "다음 곡으로 전환",
+    "en": "Switch to next track"
+   }
+  },
+  {
+   "value": 301,
+   "page": "FUNC",
+   "label": {
+    "ko": "타이핑 모드 애니메이션 끄기",
+    "en": "Turn off typing mode animation"
+   }
+  },
+  {
+   "value": 302,
+   "page": "FUNC",
+   "label": {
+    "ko": "LOGO 조명 속도 증가",
+    "en": "Increase LOGO light speed"
+   }
+  },
+  {
+   "value": 303,
+   "page": "FUNC",
+   "label": {
+    "ko": "LOGO 조명 속도 감소",
+    "en": "Decrease LOGO light speed"
+   }
+  },
+  {
+   "value": 304,
+   "page": "FUNC",
+   "label": {
+    "ko": "실행 취소",
+    "en": "Undo"
+   }
+  },
+  {
+   "value": 305,
+   "page": "FUNC",
+   "label": {
+    "ko": "다시 실행",
+    "en": "Redo"
+   }
+  },
+  {
+   "value": 306,
+   "page": "FUNC",
+   "label": {
+    "ko": "짧게 눌러 마이크 켜기",
+    "en": "Short press to turn on microphone"
+   }
+  },
+  {
+   "value": 307,
+   "page": "FUNC",
+   "label": {
+    "ko": "길게 눌러 마이크 켜기",
+    "en": "Long press to turn on microphone"
+   }
+  },
+  {
+   "value": 308,
+   "page": "FUNC",
+   "label": {
+    "ko": "E/J",
+    "en": "E/J"
+   }
+  }
+ ],
+ "funcV2": [
+  {
+   "value": 4096,
+   "page": "FUNC_V2",
+   "label": {
+    "ko": "공장 설정 복원",
+    "en": "Restore Factory Settings"
+   },
+   "keyType": 2
+  },
+  {
+   "value": 4097,
+   "page": "FUNC_V2",
+   "label": {
+    "ko": "Windows 시스템으로 전환",
+    "en": "Switch to Windows system"
+   },
+   "keyType": 2
+  },
+  {
+   "value": 4098,
+   "page": "FUNC_V2",
+   "label": {
+    "ko": "MAC 시스템으로 전환",
+    "en": "Switch to MAC system"
+   },
+   "keyType": 2
+  },
+  {
+   "value": 4099,
+   "page": "FUNC_V2",
+   "label": {
+    "ko": "안드로이드 시스템으로 전환",
+    "en": "Switch to Android system"
+   },
+   "keyType": 2
+  },
+  {
+   "value": 4100,
+   "page": "FUNC_V2",
+   "label": {
+    "ko": "iOS 시스템으로 전환",
+    "en": "Switch to iOS"
+   },
+   "keyType": 2
+  },
+  {
+   "value": 4101,
+   "page": "FUNC_V2",
+   "label": {
+    "ko": "Win/MAC 순환 전환",
+    "en": "Win/Mac Cycle Switching"
+   },
+   "keyType": 1
+  },
+  {
+   "value": 4102,
+   "page": "FUNC_V2",
+   "label": {
+    "ko": "WASD<->방향키",
+    "en": "WASD <-> Arrow Keys"
+   },
+   "keyType": 1
+  },
+  {
+   "value": 4103,
+   "page": "FUNC_V2",
+   "label": {
+    "ko": "배터리 잔량 확인",
+    "en": "Check Battery Level"
+   },
+   "keyType": 1
+  },
+  {
+   "value": 4104,
+   "page": "FUNC_V2",
+   "label": {
+    "ko": "Win 키 잠금/잠금 해제",
+    "en": "Lock/Unlock the Win Key"
+   },
+   "keyType": 1
+  },
+  {
+   "value": 8192,
+   "page": "FUNC_V2",
+   "label": {
+    "ko": "블루투스 채널 1",
+    "en": "Bluetooth Channel 1"
+   },
+   "keyType": 1
+  },
+  {
+   "value": 8193,
+   "page": "FUNC_V2",
+   "label": {
+    "ko": "블루투스 채널 2",
+    "en": "Bluetooth Channel 2"
+   },
+   "keyType": 1
+  },
+  {
+   "value": 8194,
+   "page": "FUNC_V2",
+   "label": {
+    "ko": "블루투스 채널 3",
+    "en": "Bluetooth Channel 3"
+   },
+   "keyType": 1
+  },
+  {
+   "value": 8195,
+   "page": "FUNC_V2",
+   "label": {
+    "ko": "블루투스 채널 4",
+    "en": "Bluetooth Channel 4"
+   },
+   "keyType": 1
+  },
+  {
+   "value": 8196,
+   "page": "FUNC_V2",
+   "label": {
+    "ko": "블루투스 채널 5",
+    "en": "Bluetooth Channel 5"
+   },
+   "keyType": 1
+  },
+  {
+   "value": 8197,
+   "page": "FUNC_V2",
+   "label": {
+    "ko": "Bluetooth 채널 1이 페어링에 들어갑니다.",
+    "en": "Bluetooth channel 1 enters pairing"
+   },
+   "keyType": 2
+  },
+  {
+   "value": 8198,
+   "page": "FUNC_V2",
+   "label": {
+    "ko": "Bluetooth 채널 2가 페어링에 들어갑니다.",
+    "en": "Bluetooth channel 2 enters pairing"
+   },
+   "keyType": 2
+  },
+  {
+   "value": 8199,
+   "page": "FUNC_V2",
+   "label": {
+    "ko": "Bluetooth 채널 3이 페어링에 들어갑니다.",
+    "en": "Bluetooth channel 3 enters pairing"
+   },
+   "keyType": 2
+  },
+  {
+   "value": 8200,
+   "page": "FUNC_V2",
+   "label": {
+    "ko": "Bluetooth 채널 4가 페어링에 들어갑니다.",
+    "en": "Bluetooth channel 4 enters pairing"
+   },
+   "keyType": 2
+  },
+  {
+   "value": 8201,
+   "page": "FUNC_V2",
+   "label": {
+    "ko": "Bluetooth 채널 5가 페어링에 들어갑니다.",
+    "en": "Bluetooth channel 5 enters pairing"
+   },
+   "keyType": 2
+  },
+  {
+   "value": 8202,
+   "page": "FUNC_V2",
+   "label": {
+    "ko": "무선 재연결",
+    "en": "Wireless Reconnect"
+   },
+   "keyType": 1
+  },
+  {
+   "value": 8203,
+   "page": "FUNC_V2",
+   "label": {
+    "ko": "무선 페어링",
+    "en": "Wireless pairing"
+   },
+   "keyType": 2
+  },
+  {
+   "value": 8204,
+   "page": "FUNC_V2",
+   "label": {
+    "ko": "USB 모드로 다시 전환",
+    "en": "Switch back to USB mode"
+   },
+   "keyType": 1
+  },
+  {
+   "value": 12288,
+   "page": "FUNC_V2",
+   "label": {
+    "ko": "주요 조명 효과 전환",
+    "en": "Main lighting effect switching"
+   },
+   "keyType": 1
+  },
+  {
+   "value": 12289,
+   "page": "FUNC_V2",
+   "label": {
+    "ko": "주요 조명 색상 전환",
+    "en": "Main light color switching"
+   },
+   "keyType": 1
+  },
+  {
+   "value": 12290,
+   "page": "FUNC_V2",
+   "label": {
+    "ko": "주요 조명 밝기",
+    "en": "Main light brightness"
+   },
+   "keyType": 1
+  },
+  {
+   "value": 12291,
+   "page": "FUNC_V2",
+   "label": {
+    "ko": "주요 조명 밝기-",
+    "en": "Main light brightness-"
+   },
+   "keyType": 1
+  },
+  {
+   "value": 12292,
+   "page": "FUNC_V2",
+   "label": {
+    "ko": "주요 광속",
+    "en": "main light speed"
+   },
+   "keyType": 1
+  },
+  {
+   "value": 12293,
+   "page": "FUNC_V2",
+   "label": {
+    "ko": "주요 광속-",
+    "en": "Main light speed-"
+   },
+   "keyType": 1
+  },
+  {
+   "value": 12294,
+   "page": "FUNC_V2",
+   "label": {
+    "ko": "주 조명 끄기",
+    "en": "Turn off main light"
+   },
+   "keyType": 1
+  },
+  {
+   "value": 12295,
+   "page": "FUNC_V2",
+   "label": {
+    "ko": "주 조명 켜기",
+    "en": "Turn on main light"
+   },
+   "keyType": 1
+  },
+  {
+   "value": 12296,
+   "page": "FUNC_V2",
+   "label": {
+    "ko": "측면 조명 효과 전환",
+    "en": "Side Light Effect Switch"
+   },
+   "keyType": 1
+  },
+  {
+   "value": 12297,
+   "page": "FUNC_V2",
+   "label": {
+    "ko": "측면 조명 색상 전환",
+    "en": "Side Light Color Switch"
+   },
+   "keyType": 1
+  },
+  {
+   "value": 12298,
+   "page": "FUNC_V2",
+   "label": {
+    "ko": "측면 조명 밝기 조정",
+    "en": "Side light brightness adjustment"
+   },
+   "keyType": 1
+  },
+  {
+   "value": 12299,
+   "page": "FUNC_V2",
+   "label": {
+    "ko": "측면 조명 밝기 조정-",
+    "en": "Side light brightness adjustment-"
+   },
+   "keyType": 1
+  },
+  {
+   "value": 12300,
+   "page": "FUNC_V2",
+   "label": {
+    "ko": "측면 조명 속도 조정",
+    "en": "Side light speed adjustment"
+   },
+   "keyType": 1
+  },
+  {
+   "value": 12301,
+   "page": "FUNC_V2",
+   "label": {
+    "ko": "측면 조명 속도 조정-",
+    "en": "Side light speed adjustment-"
+   },
+   "keyType": 1
+  },
+  {
+   "value": 12302,
+   "page": "FUNC_V2",
+   "label": {
+    "ko": "측면 조명을 끄십시오",
+    "en": "Turn off side lights"
+   },
+   "keyType": 1
+  },
+  {
+   "value": 12303,
+   "page": "FUNC_V2",
+   "label": {
+    "ko": "측면 조명 켜 줘",
+    "en": "turn on side lights"
+   },
+   "keyType": 1
+  },
+  {
+   "value": 12304,
+   "page": "FUNC_V2",
+   "label": {
+    "ko": "주 조명 영역 방향 전환",
+    "en": "Main light area direction switching"
+   },
+   "keyType": 1
+  },
+  {
+   "value": 12305,
+   "page": "FUNC_V2",
+   "label": {
+    "ko": "메인 전등 스위치",
+    "en": "Main light switch"
+   },
+   "keyType": 1
+  },
+  {
+   "value": 12306,
+   "page": "FUNC_V2",
+   "label": {
+    "ko": "주변광 모드 전환",
+    "en": "Ambient light mode switching"
+   },
+   "keyType": 1
+  },
+  {
+   "value": 12307,
+   "page": "FUNC_V2",
+   "label": {
+    "ko": "주변광 색상 전환",
+    "en": "Ambient light color switching"
+   },
+   "keyType": 1
+  },
+  {
+   "value": 12308,
+   "page": "FUNC_V2",
+   "label": {
+    "ko": "주변광 밝기 전환( )",
+    "en": "Ambient light brightness switching ( )"
+   },
+   "keyType": 1
+  },
+  {
+   "value": 12309,
+   "page": "FUNC_V2",
+   "label": {
+    "ko": "주변광 속도 전환( )",
+    "en": "Ambient light speed switching ( )"
+   },
+   "keyType": 1
+  },
+  {
+   "value": 12310,
+   "page": "FUNC_V2",
+   "label": {
+    "ko": "측면 조명 색상 블록 색상 전환",
+    "en": "Side light color block color switching"
+   },
+   "keyType": 1
+  },
+  {
+   "value": 12311,
+   "page": "FUNC_V2",
+   "label": {
+    "ko": "전체 조명 켜기/끄기 전환",
+    "en": "Full light on/off switching"
+   },
+   "keyType": 1
+  },
+  {
+   "value": 12312,
+   "page": "FUNC_V2",
+   "label": {
+    "ko": "도트 매트릭스 디스플레이 켜기/끄기",
+    "en": "Turn the dot-matrix display on/off"
+   },
+   "keyType": 1
+  },
+  {
+   "value": 12313,
+   "page": "FUNC_V2",
+   "label": {
+    "ko": "GIF 조명 효과 전환",
+    "en": "GIF Lighting Effects Switch"
+   },
+   "keyType": 1
+  },
+  {
+   "value": 12314,
+   "page": "FUNC_V2",
+   "label": {
+    "ko": "노브 조명 효과 전환",
+    "en": "Knob light effect switch"
+   },
+   "keyType": 1
+  },
+  {
+   "value": 12315,
+   "page": "FUNC_V2",
+   "label": {
+    "ko": "노브 조명 색상 전환",
+    "en": "Knob light color switch"
+   },
+   "keyType": 1
+  },
+  {
+   "value": 12316,
+   "page": "FUNC_V2",
+   "label": {
+    "ko": "노브 조명 밝기 전환",
+    "en": "Knob light brightness switch"
+   },
+   "keyType": 1
+  },
+  {
+   "value": 12317,
+   "page": "FUNC_V2",
+   "label": {
+    "ko": "노브 조명 속도 전환",
+    "en": "Knob light speed switch"
+   },
+   "keyType": 1
+  },
+  {
+   "value": 12318,
+   "page": "FUNC_V2",
+   "label": {
+    "ko": "원 클릭 하얀 빛",
+    "en": "One-click white light"
+   },
+   "keyType": 1
+  },
+  {
+   "value": 16384,
+   "page": "FUNC_V2",
+   "label": {
+    "ko": "이전 인터페이스로 전환",
+    "en": "Switch to the previous interface"
+   },
+   "keyType": 1
+  },
+  {
+   "value": 16385,
+   "page": "FUNC_V2",
+   "label": {
+    "ko": "다음 인터페이스로 전환",
+    "en": "Switch to the next interface"
+   },
+   "keyType": 1
+  },
+  {
+   "value": 16386,
+   "page": "FUNC_V2",
+   "label": {
+    "ko": "키를 눌렀는지 확인하세요.",
+    "en": "Confirm key pressed"
+   },
+   "keyType": 1
+  },
+  {
+   "value": 16387,
+   "page": "FUNC_V2",
+   "label": {
+    "ko": "화면 켜기/끄기",
+    "en": "Screen On/Off"
+   },
+   "keyType": 1
+  },
+  {
+   "value": 28672,
+   "page": "FUNC_V2",
+   "label": {
+    "ko": "운전자를 켜십시오",
+    "en": "Turn on the driver"
+   },
+   "keyType": 1
+  },
+  {
+   "value": 28673,
+   "page": "FUNC_V2",
+   "label": {
+    "ko": "시스템 밝기-",
+    "en": "System Brightness-"
+   },
+   "keyType": 1
+  },
+  {
+   "value": 28674,
+   "page": "FUNC_V2",
+   "label": {
+    "ko": "시스템 밝기 +",
+    "en": "System Brightness +"
+   },
+   "keyType": 1
+  },
+  {
+   "value": 28675,
+   "page": "FUNC_V2",
+   "label": {
+    "ko": "시스템 작업 전환/최근 작업",
+    "en": "System Task Switching / Recent Tasks"
+   },
+   "keyType": 1
+  },
+  {
+   "value": 28676,
+   "page": "FUNC_V2",
+   "label": {
+    "ko": "시스템 홈페이지",
+    "en": "System Home Page"
+   },
+   "keyType": 1
+  },
+  {
+   "value": 28677,
+   "page": "FUNC_V2",
+   "label": {
+    "ko": "이전 트랙",
+    "en": "Previous Track"
+   },
+   "keyType": 1
+  },
+  {
+   "value": 28678,
+   "page": "FUNC_V2",
+   "label": {
+    "ko": "재생 / 일시 정지",
+    "en": "Play /Pause"
+   },
+   "keyType": 1
+  },
+  {
+   "value": 28679,
+   "page": "FUNC_V2",
+   "label": {
+    "ko": "다음 트랙",
+    "en": "Next Track"
+   },
+   "keyType": 1
+  },
+  {
+   "value": 28680,
+   "page": "FUNC_V2",
+   "label": {
+    "ko": "음소거",
+    "en": "Mute"
+   },
+   "keyType": 1
+  },
+  {
+   "value": 28681,
+   "page": "FUNC_V2",
+   "label": {
+    "ko": "볼륨 낮추기",
+    "en": "Volume -"
+   },
+   "keyType": 1
+  },
+  {
+   "value": 28682,
+   "page": "FUNC_V2",
+   "label": {
+    "ko": "볼륨 높이기",
+    "en": "Volume +"
+   },
+   "keyType": 1
+  },
+  {
+   "value": 28683,
+   "page": "FUNC_V2",
+   "label": {
+    "ko": "공식 홈페이지를 열어보세요",
+    "en": "Open the official website"
+   },
+   "keyType": 1
+  }
+ ]
+}
